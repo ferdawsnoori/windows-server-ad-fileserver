@@ -1,6 +1,6 @@
  # Windows Server 2025 File Server, Active Directory (AGDLP) & GPO Lab
 
-📄 **[Read the full 42-page technical lab report with screenshots (PDF)](./Windows-Server-2025-FileServer-AD-GPO-Lab.pdf)**
+📄 **[Read the full 42-page technical lab report with screenshots (PDF)](./Windows-Server-2025-FileServer-AD-GPO-Lab.pdf.pdf)**
 
 ## 📌 Project Overview
 
